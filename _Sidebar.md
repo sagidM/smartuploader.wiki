@@ -1,6 +1,6 @@
 [Introduction](https://github.com/kofon95/smartuploader/wiki#smartuploader-guide)
 
-[options parameter](https://github.com/kofon95/smartuploader/wiki#options-parameter)
+[Options parameter](https://github.com/kofon95/smartuploader/wiki#options-parameter)
 
 * [Primitive options](https://github.com/kofon95/smartuploader/wiki#primitive-options)
 
@@ -8,4 +8,4 @@
 
 * [Callbacks](https://github.com/kofon95/smartuploader/wiki#callbacks)
 
-[more examples](https://github.com/kofon95/smartuploader/wiki#see-more-examples)
+[More examples](https://github.com/kofon95/smartuploader/wiki#see-more-examples)
