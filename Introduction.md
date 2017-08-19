@@ -1,1 +1,1 @@
-Welcome to the smartuploader wiki!
+Welc1
