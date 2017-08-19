@@ -1,1 +1,1 @@
-[Intro](/smartuploader/wiki#smartuploader-guide)
+[Intro](/kofon95/smartuploader/wiki#smartuploader-guide)
