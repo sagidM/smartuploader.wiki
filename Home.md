@@ -65,7 +65,7 @@ fileMimeTypeMatcher: /image\/\*/,
 * **validateEach** callback which should returns valid status file (true or false).  
 Signature: `function(fileIndex)`
 
-* **validateAll** callback which should returns valid status file (true or false).  
+* **validateAll** callback which should returns subarray of valid files.  
 Signature: `function(files)`
 
 
