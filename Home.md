@@ -42,6 +42,8 @@ result.upload();
 * * `"ignore"` - ignore only wrong files
 * * `"error"` - ignore and show some error (add **error** class to drop zone)
 
+* **autoUpload** [Boolean: false] uploads files when user drops (or select via file input) files, if it's true, and does nothing otherwise (mutable by result's value).
+
 ***
 
 ### Validation
