@@ -89,21 +89,21 @@ validateAll: function(files){
 
 ### Callbacks
 
-* **uploadBegin** - before each file uploads callback
-* **uploadEnd** - after each file has been uploaded callback  
+* **uploadBegin** emits before each file uploads
+* **uploadEnd** emits after each file finishes uploading  
 Signature for both callback should be like this  
 `function(filename, fileIndex, blob)`  for _multiple upload_  
 `function(filenames, _, blobs)`   for _single upload_  
-* > Note: in case multiple upload off, these two will be called one one time
+* > Note: in case multiple upload off, these two will be called one by one
 
 ***
 
-* **done** - after all file have been uploaded callback  
+* **done** emits after all files have been uploaded  
 Signature: `function(filenames)`
 
 ***
 
-* **wrapperForInvalidFile** - should return HTML as _wrapper_'s child for each wrong file  
+* **wrapperForInvalidFile** should return HTML as _wrapper_'s child for each wrong file  
 Signature: `function(fileIndex)`
 * * Example:
 ```js
@@ -116,12 +116,12 @@ wrapperForInvalidFile: function(fileIndex) {
 
 ***
 
-* **action** should be object or function that returns object like this  
+* **action** should be object or function that returns object with this signature  
 `{name: String, rename: String, params: {...}}`  
 - - Where:  
 - - - **name** is the name of action;
 - - - **rename** is function with signature `function(filenameWithoutExt, ext, fileIndex)`, which should return string;
-- - - **params** is parameter for apropriate action;
+- - - **params** is parameter for appropriate action;
 
 Example for _"image"_ action:
 
@@ -148,15 +148,14 @@ action: function(fileIndex){
 }
 // ...
 ```
-> Note: **ext** in **rename** includes "."
 
 ***
 
-* **ajaxSettings** - **smartuploader** call _"jQuery.ajax(obj)"_, so you can change this _"obj"_ as you want.  
+* **ajaxSettings** - **smartuploader** calls _"jQuery.ajax(obj)"_, so you can change that _"obj"_ as you want.  
 More information https://api.jquery.com/jquery.ajax/
 
 
-* **formData** - before calling _jQuery.ajax(obj)_,  **smartuploader** creates _data_ as **FormData**. It set _file input_'s name as a key and file (or blob) as a value. So you can override this behaviour by setting callback that returns **FormData**'s object  
+* **formData** - before calling _jQuery.ajax(obj)_,  **smartuploader** creates _data_ as **FormData**. It sets _file input_'s name as a key and file (or blob) as a value. So you can override this behaviour by setting callback that returns **FormData**'s object  
 For example:
 
 ```js
